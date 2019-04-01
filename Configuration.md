@@ -1,0 +1,90 @@
+#### Set configuration
+
+To have an access for ```Truemail.configuration``` and gem features, you must configure it first as in the example below:
+
+```ruby
+require 'truemail'
+
+Truemail.configure do |config|
+  # Required parameter. Must be an existing email on behalf of which verification will be performed
+  config.verifier_email = 'verifier@example.com'
+
+  # Optional parameter. Must be an existing domain on behalf of which verification will be performed.
+  # By default verifier domain based on verifier email
+  config.verifier_domain = 'somedomain.com'
+
+  # Optional parameter. You can override default regex pattern
+  config.email_pattern = /regex_pattern/
+
+  # Optional parameter. Connection timeout is equal to 2 ms by default.
+  config.connection_timeout = 1
+
+  # Optional parameter. A SMTP server response timeout is equal to 2 ms by default.
+  config.response_timeout = 1
+
+  # Optional parameter. Total of timeout retry. It is equal to 1 by default.
+  config.retry_count = 2
+
+  # Optional parameter. You can predefine which type of validation will be used for domains.
+  # Available validation types: :regex, :mx, :smtp
+  # This configuration will be used over current or default validation type parameter
+  # All of validations for 'somedomain.com' will be processed with mx validation only
+  config.validation_type_for = { 'somedomain.com' => :mx }
+
+  # Optional parameter. This option will be parse bodies of SMTP errors. It will be helpful
+  # if SMTP server does not return an exact answer that the email does not exist
+  # By default this option is disabled, available for SMTP validation only.
+  config.smtp_safe_check = true
+end
+```
+
+#### Read configuration
+
+After successful configuration, you can read current Truemail configuration instance anywhere in your application.
+
+```ruby
+Truemail.configuration
+
+=> #<Truemail::Configuration:0x000055590cb17b40
+ @connection_timeout=1,
+ @email_pattern=/regex_pattern/,
+ @response_timeout=1,
+ @retry_count=2,
+ @validation_type_by_domain={},
+ @verifier_domain="somedomain.com",
+ @verifier_email="verifier@example.com"
+ @smtp_safe_check=true>
+```
+
+#### Update configuration
+
+```ruby
+Truemail.configuration.connection_timeout = 3
+=> 3
+Truemail.configuration.response_timeout = 4
+=> 4
+Truemail.configuration.retry_count = 1
+=> 1
+
+Truemail.configuration
+=> #<Truemail::Configuration:0x000055590cb17b40
+ @connection_timeout=3,
+ @email_pattern=/regex_pattern/,
+ @response_timeout=4,
+ @retry_count=1,
+ @validation_type_by_domain={},
+ @verifier_domain="somedomain.com",
+ @verifier_email="verifier@example.com",
+ @smtp_safe_check=true>
+```
+
+#### Reset configuration
+
+Also you can reset Truemail configuration.
+
+```ruby
+Truemail.reset_configuration!
+=> nil
+Truemail.configuration
+=> nil
+```
