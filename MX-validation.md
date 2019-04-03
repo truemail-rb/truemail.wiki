@@ -23,7 +23,7 @@ Truemail.validate('email@example.com', with: :mx)
       success=true,
       email="email@example.com",
       domain="example.com",
-      mail_servers=["mx1.example.com", "mx2.example.com"],
+      mail_servers=["127.0.1.1", "127.0.1.2"],
       errors={},
       smtp_debug=nil>,
   @validation_type=:mx>
