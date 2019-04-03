@@ -24,7 +24,7 @@ Truemail.validate('email@example.com')
       success=true,
       email="email@example.com",
       domain="example.com",
-      mail_servers=["mx1.example.com", "mx2.example.com"],
+      mail_servers=["127.0.1.1", "127.0.1.2"],
       errors={},
       smtp_debug=nil>,
   @validation_type=:smtp>
@@ -36,7 +36,7 @@ Truemail.validate('email@example.com')
         success=false,
         email="email@example.com",
         domain="example.com",
-        mail_servers=["mx1.example.com", "mx2.example.com", "mx3.example.com"],
+        mail_servers=["127.0.1.1", "127.0.1.2"],
         errors={:smtp=>"smtp error"},
         smtp_debug=
           [#<Truemail::Validate::Smtp::Request:0x0000000002d49b10
@@ -50,7 +50,7 @@ Truemail.validate('email@example.com')
               @verifier_domain="example.com",
               @verifier_email="verifier@example.com">,
             @email="email@example.com",
-            @host="mx1.example.com",
+            @host="127.0.1.1",
             @response=
               #<struct Truemail::Validate::Smtp::Response
                 port_opened=true,
@@ -58,7 +58,7 @@ Truemail.validate('email@example.com')
                 helo=
                   #<Net::SMTP::Response:0x0000000002d5aca8
                     @status="250",
-                    @string="250 mx1.example.com Hello example.com\n">,
+                    @string="250 127.0.1.1 Hello example.com\n">,
                 mailfrom=
                   #<Net::SMTP::Response:0x0000000002d5a618
                     @status="250",
@@ -87,7 +87,7 @@ Truemail.validate('email@example.com')
         success=true,
         email="email@example.com",
         domain="example.com",
-        mail_servers=["mx1.example.com"],
+        mail_servers=["127.0.1.1", "127.0.1.2"],
         errors={},
         smtp_debug=
           [#<Truemail::Validate::Smtp::Request:0x0000000002c95d40
@@ -101,7 +101,7 @@ Truemail.validate('email@example.com')
                 @verifier_domain="example.com",
                 @verifier_email="verifier@example.com">,
               @email="email@example.com",
-              @host="mx1.example.com",
+              @host="127.0.1.1",
               @response=
                 #<struct Truemail::Validate::Smtp::Response
                   port_opened=true,
@@ -109,7 +109,7 @@ Truemail.validate('email@example.com')
                   helo=
                     #<Net::SMTP::Response:0x0000000002c934c8
                     @status="250",
-                    @string="250 mx1.example.com\n">,
+                    @string="250 127.0.1.1\n">,
                   mailfrom=false,
                   rcptto=nil,
                   errors={:mailfrom=>"554 5.7.1 Client host blocked\n", :connection=>"server dropped connection after response"}>>,]>,
@@ -122,7 +122,7 @@ Truemail.validate('email@example.com')
       success=false,
       email="email@example.com",
       domain="example.com",
-      mail_servers=["mx1.example.com", "mx2.example.com", "mx3.example.com"],
+      mail_servers=["127.0.1.1", "127.0.1.2"],
       errors={:smtp=>"smtp error"},
       smtp_debug=
         [#<Truemail::Validate::Smtp::Request:0x0000000002d49b10
@@ -136,7 +136,7 @@ Truemail.validate('email@example.com')
               @verifier_domain="example.com",
               @verifier_email="verifier@example.com">,
           @email="email@example.com",
-          @host="mx1.example.com",
+          @host="127.0.1.1",
           @response=
             #<struct Truemail::Validate::Smtp::Response
               port_opened=true,
@@ -144,7 +144,7 @@ Truemail.validate('email@example.com')
               helo=
               #<Net::SMTP::Response:0x0000000002d5aca8
                 @status="250",
-                @string="250 mx1.example.com Hello example.com\n">,
+                @string="250 127.0.1.1 Hello example.com\n">,
               mailfrom=#<Net::SMTP::Response:0x0000000002d5a618 @status="250", @string="250 OK\n">,
               rcptto=false,
               errors={:rcptto=>"550 User not found\n"}>>]>,
