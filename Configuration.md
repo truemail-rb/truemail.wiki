@@ -22,8 +22,10 @@ Truemail.configure do |config|
   # Optional parameter. A SMTP server response timeout is equal to 2 ms by default.
   config.response_timeout = 1
 
-  # Optional parameter. Total of timeout retry. It is equal to 1 by default.
-  config.retry_count = 2
+  # Optional parameter. Total of connection attempts. It is equal to 2 by default.
+  # This parameter uses in mx lookup timeout error and smtp request (for cases when
+  # there is one mx server).
+  config.connection_attempts = 2
 
   # Optional parameter. You can predefine which type of validation will be used for domains.
   # Available validation types: :regex, :mx, :smtp
@@ -49,7 +51,7 @@ Truemail.configuration
  @connection_timeout=1,
  @email_pattern=/regex_pattern/,
  @response_timeout=1,
- @retry_count=2,
+ @connection_attempts=2,
  @validation_type_by_domain={},
  @verifier_domain="somedomain.com",
  @verifier_email="verifier@example.com"
@@ -63,7 +65,7 @@ Truemail.configuration.connection_timeout = 3
 => 3
 Truemail.configuration.response_timeout = 4
 => 4
-Truemail.configuration.retry_count = 1
+Truemail.configuration.connection_attempts = 1
 => 1
 
 Truemail.configuration
@@ -71,7 +73,7 @@ Truemail.configuration
  @connection_timeout=3,
  @email_pattern=/regex_pattern/,
  @response_timeout=4,
- @retry_count=1,
+ @connection_attempts=1,
  @validation_type_by_domain={},
  @verifier_domain="somedomain.com",
  @verifier_email="verifier@example.com",
