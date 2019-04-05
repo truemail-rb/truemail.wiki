@@ -4,7 +4,7 @@ SMTP validation is a final, third validation level. This type of validation trie
 [Regex validation] -> [MX validation] -> [SMTP validation]
 ```
 
-If total count of MX servers is equal to one, ```Truemail::Smtp``` validator will use value from ```Truemail.configuration.connection_attempts``` as connection attempts. By default it's equal 1.
+If total count of MX servers is equal to one, ```Truemail::Smtp``` validator will use value from ```Truemail.configuration.connection_attempts``` as connection attempts. By default it's equal 2.
 
 By default, you don't need pass with-parameter to use it. Example of usage is specified below:
 
