@@ -57,7 +57,7 @@ Truemail.configuration
  @connection_timeout=1,
  @email_pattern=/regex_pattern/,
  @response_timeout=1,
- @connection_attempts=2,
+ @connection_attempts=3,
  @validation_type_by_domain={},
  @verifier_domain="somedomain.com",
  @verifier_email="verifier@example.com"
