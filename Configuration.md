@@ -6,10 +6,12 @@ To have an access for ```Truemail.configuration``` and gem features, you must co
 require 'truemail'
 
 Truemail.configure do |config|
-  # Required parameter. Must be an existing email on behalf of which verification will be performed
+  # Required parameter. Must be an existing email on behalf of which
+  # verification will be performed
   config.verifier_email = 'verifier@example.com'
 
-  # Optional parameter. Must be an existing domain on behalf of which verification will be performed.
+  # Optional parameter. Must be an existing domain on behalf of which
+  # verification will be performed.
   # By default verifier domain based on verifier email
   config.verifier_domain = 'somedomain.com'
 
@@ -19,15 +21,18 @@ Truemail.configure do |config|
   # Optional parameter. Connection timeout is equal to 2 ms by default.
   config.connection_timeout = 1
 
-  # Optional parameter. A SMTP server response timeout is equal to 2 ms by default.
+  # Optional parameter. A SMTP server response timeout is equal to 2 ms
+  # by default.
   config.response_timeout = 1
 
-  # Optional parameter. Total of connection attempts. It is equal to 2 by default.
-  # This parameter uses in mx lookup timeout error and smtp request (for cases when
-  # there is one mx server).
+  # Optional parameter. Total of connection attempts. It is equal to 2
+  # by default.
+  # This parameter uses in mx lookup timeout error and smtp request (for
+  # cases when there is one mx server).
   config.connection_attempts = 2
 
-  # Optional parameter. You can predefine which type of validation will be used for domains.
+  # Optional parameter. You can predefine which type of validation will be used
+  # for domains.
   # Available validation types: :regex, :mx, :smtp
   # This configuration will be used over current or default validation type parameter
   # All of validations for 'somedomain.com' will be processed with mx validation only
