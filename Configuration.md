@@ -21,26 +21,27 @@ Truemail.configure do |config|
   # Optional parameter. Connection timeout is equal to 2 ms by default.
   config.connection_timeout = 1
 
-  # Optional parameter. A SMTP server response timeout is equal to 2 ms
-  # by default.
+  # Optional parameter. A SMTP server response timeout is equal to
+  # 2 ms by default.
   config.response_timeout = 1
 
-  # Optional parameter. Total of connection attempts. It is equal to 2
-  # by default.
-  # This parameter uses in mx lookup timeout error and smtp request (for
-  # cases when there is one mx server).
+  # Optional parameter. Total of connection attempts. It is equal to
+  # 2 by default.
+  # This parameter uses in mx lookup timeout error and smtp request
+  # (for cases when there is one mx server).
   config.connection_attempts = 2
 
-  # Optional parameter. You can predefine which type of validation will be used
-  # for domains.
-  # Available validation types: :regex, :mx, :smtp
-  # This configuration will be used over current or default validation type parameter
-  # All of validations for 'somedomain.com' will be processed with mx validation only
+  # Optional parameter. You can predefine which type of validation will
+  # be used for domains. Available validation types: :regex, :mx, :smtp
+  # This configuration will be used over current or default validation
+  # type parameter. All of validations for 'somedomain.com' will be
+  # processed with mx validation only
   config.validation_type_for = { 'somedomain.com' => :mx }
 
-  # Optional parameter. This option will be parse bodies of SMTP errors. It will be helpful
-  # if SMTP server does not return an exact answer that the email does not exist
-  # By default this option is disabled, available for SMTP validation only.
+  # Optional parameter. This option will be parse bodies of SMTP errors.
+  # It will be helpful if SMTP server does not return an exact answer that
+  # the email does not exist. By default this option is disabled, available
+  # for SMTP validation only.
   config.smtp_safe_check = true
 end
 ```
