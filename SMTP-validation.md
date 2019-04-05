@@ -4,6 +4,8 @@ SMTP validation is a final, third validation level. This type of validation trie
 [Regex validation] -> [MX validation] -> [SMTP validation]
 ```
 
+If total count of MX servers is equal to one, ```Truemail::Smtp``` validator will use value from ```Truemail.configuration.connection_attempts``` as connection attempts. By default it's equal 1.
+
 By default, you don't need pass with-parameter to use it. Example of usage is specified below:
 
 With ```smtp_safe_check = false```
@@ -45,12 +47,14 @@ Truemail.validate('email@example.com')
               @connection_timeout=2,
               @email_pattern=/regex_pattern/,
               @response_timeout=2,
+              @connection_attempts=2,
               @smtp_safe_check=false,
               @validation_type_by_domain={},
               @verifier_domain="example.com",
               @verifier_email="verifier@example.com">,
             @email="email@example.com",
             @host="127.0.1.1",
+            @attempts=nil,
             @response=
               #<struct Truemail::Validate::Smtp::Response
                 port_opened=true,
@@ -96,12 +100,14 @@ Truemail.validate('email@example.com')
                 @connection_timeout=2,
                 @email_pattern=/regex_pattern/,
                 @response_timeout=2,
+                @connection_attempts=2,
                 @smtp_safe_check=true,
                 @validation_type_by_domain={},
                 @verifier_domain="example.com",
                 @verifier_email="verifier@example.com">,
               @email="email@example.com",
               @host="127.0.1.1",
+              @attempts=nil,
               @response=
                 #<struct Truemail::Validate::Smtp::Response
                   port_opened=true,
@@ -131,12 +137,14 @@ Truemail.validate('email@example.com')
               @connection_timeout=2,
               @email_pattern=/regex_pattern/,
               @response_timeout=2,
+              @connection_attempts=2,
               @smtp_safe_check=true,
               @validation_type_by_domain={},
               @verifier_domain="example.com",
               @verifier_email="verifier@example.com">,
           @email="email@example.com",
           @host="127.0.1.1",
+          @attempts=nil,
           @response=
             #<struct Truemail::Validate::Smtp::Response
               port_opened=true,
