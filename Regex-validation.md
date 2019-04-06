@@ -31,7 +31,7 @@ require 'truemail'
 
 Truemail.configure do |config|
   config.verifier_email = 'verifier@example.com'
-  config.config.email_pattern = /regex_pattern/
+  config.email_pattern = /regex_pattern/
 end
 
 Truemail.validate('email@example.com', with: :regex)
