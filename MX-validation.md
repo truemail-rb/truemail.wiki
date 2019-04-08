@@ -4,7 +4,7 @@ Validation by MX records is the second validation level. It uses Regex validatio
 [Regex validation] -> [MX validation]
 ```
 
-Truemail MX validation performs strictly following the [RFC 5321](https://tools.ietf.org/html/rfc5321#section-5) standard.
+Please note, Truemail MX validator not performs strict compliance of the [RFC 5321](https://tools.ietf.org/html/rfc5321#section-5) standard for best validation outcome.
 
 Example of usage:
 
