@@ -4,6 +4,7 @@ The Truemail gem helps you validate emails by regex pattern, presence of domain 
 
 - Configurable validator, validate only what you need
 - Zero runtime dependencies
+- Has simple SMTP debugger
 - 100% test coverage
 
 ## Email Validation Methods
