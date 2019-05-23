@@ -32,11 +32,12 @@ Truemail.configure do |config|
   config.connection_attempts = 2
 
   # Optional parameter. You can predefine which type of validation will
-  # be used for domains. Available validation types: :regex, :mx, :smtp
+  # be used for domains. Also you can skip validation by domain.
+  # Available validation types: :regex, :mx, :smtp, :skip
   # This configuration will be used over current or default validation
   # type parameter. All of validations for 'somedomain.com' will be
-  # processed with mx validation only
-  config.validation_type_for = { 'somedomain.com' => :mx }
+  # processed with mx validation only. And for 'otherdomain.com' will be skiped
+  config.validation_type_for = { 'somedomain.com' => :mx, 'otherdomain.com' => :skip }
 
   # Optional parameter. This option will be parse bodies of SMTP errors.
   # It will be helpful if SMTP server does not return an exact answer that
