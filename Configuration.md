@@ -36,7 +36,7 @@ Truemail.configure do |config|
   # Available validation types: :regex, :mx, :smtp, :skip
   # This configuration will be used over current or default validation
   # type parameter. All of validations for 'somedomain.com' will be
-  # processed with mx validation only. And for 'otherdomain.com' will be skiped
+  # processed with mx validation only. And for 'otherdomain.com' will be skipped
   config.validation_type_for = { 'somedomain.com' => :mx, 'otherdomain.com' => :skip }
 
   # Optional parameter. This option will be parse bodies of SMTP errors.
