@@ -33,11 +33,22 @@ Truemail.configure do |config|
 
   # Optional parameter. You can predefine which type of validation will
   # be used for domains. Also you can skip validation by domain.
-  # Available validation types: :regex, :mx, :smtp, :skip
+  # Available validation types: :regex, :mx, :smtp
   # This configuration will be used over current or default validation
   # type parameter. All of validations for 'somedomain.com' will be
-  # processed with mx validation only. And for 'otherdomain.com' will be skipped
-  config.validation_type_for = { 'somedomain.com' => :mx, 'otherdomain.com' => :skip }
+  # processed with regex validation only. And all of validations for
+  # 'otherdomain.com' will be processed with mx validation only.
+  config.validation_type_for = { 'somedomain.com' => :mx, 'otherdomain.com' => :mx }
+
+  # Optional parameter. Validation of email which contains whitelisted domain
+  # always will return true. Other validations will not processed even if it
+  # was defined in validation_type_for
+  config.whitelisted_domains = ['somedomain1.com', 'somedomain2.com']
+
+  # Optional parameter. Validation of email which contains whitelisted domain
+  # always will return false. Other validations will not processed even if it
+  # was defined in validation_type_for
+  config.blacklisted_domains = ['somedomain1.com', 'somedomain2.com']
 
   # Optional parameter. This option will be parse bodies of SMTP errors.
   # It will be helpful if SMTP server does not return an exact answer that
@@ -57,9 +68,12 @@ Truemail.configuration
 => #<Truemail::Configuration:0x000055590cb17b40
  @connection_timeout=1,
  @email_pattern=/regex_pattern/,
+ @smtp_error_body_pattern=/regex_pattern/,
  @response_timeout=1,
  @connection_attempts=3,
  @validation_type_by_domain={},
+ @whitelisted_domains=[],
+ @blacklisted_domains=[],
  @verifier_domain="somedomain.com",
  @verifier_email="verifier@example.com"
  @smtp_safe_check=true>
@@ -79,9 +93,12 @@ Truemail.configuration
 => #<Truemail::Configuration:0x000055590cb17b40
  @connection_timeout=3,
  @email_pattern=/regex_pattern/,
+ @smtp_error_body_pattern=/regex_pattern/,
  @response_timeout=4,
  @connection_attempts=1,
  @validation_type_by_domain={},
+ @whitelisted_domains=[],
+ @blacklisted_domains=[],
  @verifier_domain="somedomain.com",
  @verifier_email="verifier@example.com",
  @smtp_safe_check=true>
