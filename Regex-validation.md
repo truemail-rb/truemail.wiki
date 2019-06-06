@@ -1,4 +1,9 @@
-Validation with regex pattern is the first validation level. By default this validation not performs strictly following [RFC 5322](https://www.ietf.org/rfc/rfc5322.txt) standard, so you can override Truemail default regex pattern if you want.
+Validation with regex pattern is the first validation level. It uses whitelist/blacklist check before running itself.
+
+```code
+[Whitelist/Blacklist] -> [Regex validation]
+```
+By default this validation not performs strictly following [RFC 5322](https://www.ietf.org/rfc/rfc5322.txt) standard, so you can override Truemail default regex pattern if you want.
 
 Example of usage:
 
