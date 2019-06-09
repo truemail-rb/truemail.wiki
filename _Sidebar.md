@@ -4,14 +4,16 @@
 
 3. [Configuration](https://github.com/rubygarage/truemail/wiki/Configuration)
 
-4. [Regex Validation](https://github.com/rubygarage/truemail/wiki/Regex-validation)
+4. [Whitelist/Blacklist check](https://github.com/rubygarage/truemail/wiki/Whitelist-Blacklist-check)
 
-5. [MX Validation](https://github.com/rubygarage/truemail/wiki/MX-validation)
+5. [Regex Validation](https://github.com/rubygarage/truemail/wiki/Regex-validation)
 
-6. [SMTP Validation](https://github.com/rubygarage/truemail/wiki/SMTP-validation)
+6. [MX Validation](https://github.com/rubygarage/truemail/wiki/MX-validation)
 
-7. [Host Audit](https://github.com/rubygarage/truemail/wiki/Host-audit)
+7. [SMTP Validation](https://github.com/rubygarage/truemail/wiki/SMTP-validation)
 
-8. [Helpers](https://github.com/rubygarage/truemail/wiki/Helpers)
+8. [Host Audit](https://github.com/rubygarage/truemail/wiki/Host-audit)
 
-9. [RSpec Integration](https://github.com/rubygarage/truemail/wiki/RSpec-integration)
+9. [Helpers](https://github.com/rubygarage/truemail/wiki/Helpers)
+
+10. [RSpec Integration](https://github.com/rubygarage/truemail/wiki/RSpec-integration)
