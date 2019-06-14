@@ -38,7 +38,7 @@ Truemail.configure do |config|
   # type parameter. All of validations for 'somedomain.com' will be
   # processed with regex validation only. And all of validations for
   # 'otherdomain.com' will be processed with mx validation only.
-  config.validation_type_for = { 'somedomain.com' => :mx, 'otherdomain.com' => :mx }
+  config.validation_type_for = { 'somedomain.com' => :regex, 'otherdomain.com' => :mx }
 
   # Optional parameter. Validation of email which contains whitelisted domain
   # always will return true. Other validations will not processed even if it
