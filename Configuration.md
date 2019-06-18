@@ -31,6 +31,12 @@ Truemail.configure do |config|
   # (for cases when there is one mx server).
   config.connection_attempts = 2
 
+  # Optional parameter. You can predefine default validation type for
+  # Truemail.validate('email@email.com') call without with-parameter
+  # Available validation types: :regex, :mx, :smtp.
+  # It is equal to :smtp by default.
+  config.default_validation_type = :mx
+
   # Optional parameter. You can predefine which type of validation will
   # be used for domains. Also you can skip validation by domain.
   # Available validation types: :regex, :mx, :smtp
