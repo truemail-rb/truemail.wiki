@@ -8,7 +8,7 @@
 
 5. [Regex Validation](https://github.com/rubygarage/truemail/wiki/Regex-validation)
 
-6. [MX Validation](https://github.com/rubygarage/truemail/wiki/MX-validation)
+6. [DNS Validation](https://github.com/rubygarage/truemail/wiki/MX-validation)
 
 7. [SMTP Validation](https://github.com/rubygarage/truemail/wiki/SMTP-validation)
 
