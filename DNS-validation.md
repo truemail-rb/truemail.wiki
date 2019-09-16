@@ -1,4 +1,4 @@
-Validation by MX records is the second validation level. It uses Whitelist/Blacklist check and Regex validation before running itself. When regex validation has completed successfully then runs itself.
+Validation via DNS records is the second validation level. It uses Whitelist/Blacklist check and Regex validation before running itself. When regex validation has completed successfully then runs itself.
 
 ```code
 [Whitelist/Blacklist] -> [Regex validation] -> [MX validation]
