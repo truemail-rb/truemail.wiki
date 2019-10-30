@@ -8,6 +8,8 @@ If total count of MX servers is equal to one, ```Truemail::Smtp``` validator wil
 
 By default, you don't need pass with-parameter to use it. Example of usage is specified below:
 
+###### SMTP safe check disabled
+
 With ```smtp_safe_check = false```
 
 ```ruby
@@ -29,6 +31,21 @@ Truemail.validate('email@example.com')
       mail_servers=["127.0.1.1", "127.0.1.2"],
       errors={},
       smtp_debug=nil>,
+      configuration=
+      #<Truemail::Configuration:0x00005615e87b9298
+       @blacklisted_domains=[],
+       @connection_attempts=2,
+       @connection_timeout=2,
+       @default_validation_type=:smtp,
+       @email_pattern=/(?=\A.{6,255}\z)(\A([a-zA-Z0-9]+[\w|\-|\.|\+]*)@((?i-mx:[a-z0-9]+([\-\.]{1}[a-z0-9]+)*\.[a-z]{2,63}))\z)/,
+       @response_timeout=2,
+       @smtp_error_body_pattern=/(?=.*550)(?=.*(user|account|customer|mailbox)).*/i,
+       @smtp_safe_check=false,
+       @validation_type_by_domain={},
+       @verifier_domain="example.com",
+       @verifier_email="verifier@example.com",
+       @whitelist_validation=false,
+       @whitelisted_domains=[]>,
   @validation_type=:smtp>
 
 # SMTP validation failed
@@ -43,16 +60,9 @@ Truemail.validate('email@example.com')
         smtp_debug=
           [#<Truemail::Validate::Smtp::Request:0x0000000002d49b10
             @configuration=
-              #<Truemail::Configuration:0x0000000002d49930
+              #<Truemail::Validate::Smtp::Request::Configuration:0x00005615e8d21848
               @connection_timeout=2,
-              @email_pattern=/regex_pattern/,
-              @smtp_error_body_pattern=/regex_pattern/,
               @response_timeout=2,
-              @connection_attempts=2,
-              @smtp_safe_check=false,
-              @validation_type_by_domain={},
-              @whitelisted_domains=[],
-              @blacklisted_domains=[],
               @verifier_domain="example.com",
               @verifier_email="verifier@example.com">,
             @email="email@example.com",
@@ -72,8 +82,26 @@ Truemail.validate('email@example.com')
                     @string="250 OK\n">,
                 rcptto=false,
                 errors={:rcptto=>"550 User not found\n"}>>]>,
+          configuration=
+            #<Truemail::Configuration:0x00005615e87b9298
+             @blacklisted_domains=[],
+             @connection_attempts=2,
+             @connection_timeout=2,
+             @default_validation_type=:smtp,
+             @email_pattern=/(?=\A.{6,255}\z)(\A([a-zA-Z0-9]+[\w|\-|\.|\+]*)@((?i-mx:[a-z0-9]+([\-\.]{1}[a-z0-9]+)*\.[a-z]{2,63}))\z)/,
+             @response_timeout=2,
+             @smtp_error_body_pattern=/(?=.*550)(?=.*(user|account|customer|mailbox)).*/i,
+             @smtp_safe_check=false,
+             @validation_type_by_domain={},
+             @verifier_domain="example.com",
+             @verifier_email="verifier@example.com",
+             @whitelist_validation=false,
+             @whitelisted_domains=[]>,
     @validation_type=:smtp>
 ```
+
+
+###### SMTP safe check enabled
 
 With ```smtp_safe_check = true```
 
@@ -99,32 +127,40 @@ Truemail.validate('email@example.com')
         smtp_debug=
           [#<Truemail::Validate::Smtp::Request:0x0000000002c95d40
             @configuration=
-              #<Truemail::Configuration:0x0000000002c95b38
-                @connection_timeout=2,
-                @email_pattern=/regex_pattern/,
-                @smtp_error_body_pattern=/regex_pattern/,
-                @response_timeout=2,
-                @connection_attempts=2,
-                @smtp_safe_check=true,
-                @validation_type_by_domain={},
-                @whitelisted_domains=[],
-                @blacklisted_domains=[],
-                @verifier_domain="example.com",
-                @verifier_email="verifier@example.com">,
-              @email="email@example.com",
-              @host="127.0.1.1",
-              @attempts=nil,
-              @response=
-                #<struct Truemail::Validate::Smtp::Response
-                  port_opened=true,
-                  connection=false,
-                  helo=
-                    #<Net::SMTP::Response:0x0000000002c934c8
-                    @status="250",
-                    @string="250 127.0.1.1\n">,
-                  mailfrom=false,
-                  rcptto=nil,
-                  errors={:mailfrom=>"554 5.7.1 Client host blocked\n", :connection=>"server dropped connection after response"}>>,]>,
+              #<Truemail::Validate::Smtp::Request::Configuration:0x00005615e8d21848
+              @connection_timeout=2,
+              @response_timeout=2,
+              @verifier_domain="example.com",
+              @verifier_email="verifier@example.com">,
+            @email="email@example.com",
+            @host="127.0.1.1",
+            @attempts=nil,
+            @response=
+              #<struct Truemail::Validate::Smtp::Response
+                port_opened=true,
+                connection=false,
+                helo=
+                  #<Net::SMTP::Response:0x0000000002c934c8
+                  @status="250",
+                  @string="250 127.0.1.1\n">,
+                mailfrom=false,
+                rcptto=nil,
+                errors={:mailfrom=>"554 5.7.1 Client host blocked\n", :connection=>"server dropped connection after response"}>>,]>,
+        configuration=
+            #<Truemail::Configuration:0x00005615e87b9298
+             @blacklisted_domains=[],
+             @connection_attempts=2,
+             @connection_timeout=2,
+             @default_validation_type=:smtp,
+             @email_pattern=/(?=\A.{6,255}\z)(\A([a-zA-Z0-9]+[\w|\-|\.|\+]*)@((?i-mx:[a-z0-9]+([\-\.]{1}[a-z0-9]+)*\.[a-z]{2,63}))\z)/,
+             @response_timeout=2,
+             @smtp_error_body_pattern=/(?=.*550)(?=.*(user|account|customer|mailbox)).*/i,
+             @smtp_safe_check=false,
+             @validation_type_by_domain={},
+             @verifier_domain="example.com",
+             @verifier_email="verifier@example.com",
+             @whitelist_validation=false,
+             @whitelisted_domains=[]>,
     @validation_type=:smtp>
 
 # SMTP validation failed
@@ -139,16 +175,9 @@ Truemail.validate('email@example.com')
       smtp_debug=
         [#<Truemail::Validate::Smtp::Request:0x0000000002d49b10
           @configuration=
-            #<Truemail::Configuration:0x0000000002d49930
+              #<Truemail::Validate::Smtp::Request::Configuration:0x00005615e8d21848
               @connection_timeout=2,
-              @email_pattern=/regex_pattern/,
-              @smtp_error_body_pattern=/regex_pattern/,
               @response_timeout=2,
-              @connection_attempts=2,
-              @smtp_safe_check=true,
-              @validation_type_by_domain={},
-              @whitelisted_domains=[],
-              @blacklisted_domains=[],
               @verifier_domain="example.com",
               @verifier_email="verifier@example.com">,
           @email="email@example.com",
@@ -165,5 +194,20 @@ Truemail.validate('email@example.com')
               mailfrom=#<Net::SMTP::Response:0x0000000002d5a618 @status="250", @string="250 OK\n">,
               rcptto=false,
               errors={:rcptto=>"550 User not found\n"}>>]>,
+      configuration=
+            #<Truemail::Configuration:0x00005615e87b9298
+             @blacklisted_domains=[],
+             @connection_attempts=2,
+             @connection_timeout=2,
+             @default_validation_type=:smtp,
+             @email_pattern=/(?=\A.{6,255}\z)(\A([a-zA-Z0-9]+[\w|\-|\.|\+]*)@((?i-mx:[a-z0-9]+([\-\.]{1}[a-z0-9]+)*\.[a-z]{2,63}))\z)/,
+             @response_timeout=2,
+             @smtp_error_body_pattern=/(?=.*550)(?=.*(user|account|customer|mailbox)).*/i,
+             @smtp_safe_check=false,
+             @validation_type_by_domain={},
+             @verifier_domain="example.com",
+             @verifier_email="verifier@example.com",
+             @whitelist_validation=false,
+             @whitelisted_domains=[]>,
     @validation_type=:smtp>
 ```
