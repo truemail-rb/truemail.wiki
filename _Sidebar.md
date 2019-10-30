@@ -22,8 +22,12 @@
 
 7. [SMTP Validation](https://github.com/rubygarage/truemail/wiki/SMTP-validation)
 
-8. [Host Audit](https://github.com/rubygarage/truemail/wiki/Host-audit)
+8. [Event logger](https://github.com/rubygarage/truemail/wiki/Event-logger)
 
-9. [Helpers](https://github.com/rubygarage/truemail/wiki/Helpers)
+9. [JSON serializer](https://github.com/rubygarage/truemail/wiki/JSON-serializer)
 
-10. [RSpec Integration](https://github.com/rubygarage/truemail/wiki/RSpec-integration)
+10. [Host Audit](https://github.com/rubygarage/truemail/wiki/Host-audit)
+
+11. [Helpers](https://github.com/rubygarage/truemail/wiki/Helpers)
+
+12. [RSpec Integration](https://github.com/rubygarage/truemail/wiki/RSpec-integration)
