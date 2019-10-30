@@ -14,20 +14,22 @@
 
   - [Using custom independent configuration](https://github.com/rubygarage/truemail/wiki/Using-custom-independent-configuration)
 
-4. [Whitelist/Blacklist check](https://github.com/rubygarage/truemail/wiki/Whitelist-Blacklist-check)
+4. Validation features
 
-5. [Regex Validation](https://github.com/rubygarage/truemail/wiki/Regex-validation)
+- [Whitelist/Blacklist check](https://github.com/rubygarage/truemail/wiki/Whitelist-Blacklist-check)
 
-6. [DNS Validation](https://github.com/rubygarage/truemail/wiki/DNS-validation)
+- [Regex Validation](https://github.com/rubygarage/truemail/wiki/Regex-validation)
 
-7. [SMTP Validation](https://github.com/rubygarage/truemail/wiki/SMTP-validation)
+- [DNS Validation](https://github.com/rubygarage/truemail/wiki/DNS-validation)
 
-8. [Event logger](https://github.com/rubygarage/truemail/wiki/Event-logger)
+- [SMTP Validation](https://github.com/rubygarage/truemail/wiki/SMTP-validation)
 
-9. [JSON serializer](https://github.com/rubygarage/truemail/wiki/JSON-serializer)
+5. [Event logger](https://github.com/rubygarage/truemail/wiki/Event-logger)
 
-10. [Host Audit](https://github.com/rubygarage/truemail/wiki/Host-audit)
+6. [JSON serializer](https://github.com/rubygarage/truemail/wiki/JSON-serializer)
 
-11. [Helpers](https://github.com/rubygarage/truemail/wiki/Helpers)
+7. [Host Audit](https://github.com/rubygarage/truemail/wiki/Host-audit)
 
-12. [RSpec Integration](https://github.com/rubygarage/truemail/wiki/RSpec-integration)
+8. [Helpers](https://github.com/rubygarage/truemail/wiki/Helpers)
+
+9. [RSpec Integration](https://github.com/rubygarage/truemail/wiki/RSpec-integration)
