@@ -12,6 +12,8 @@
 
     - [Reset global configuration](https://github.com/rubygarage/truemail/wiki/Setting-global-configuration#reset-global-configuration)
 
+  - [Using custom independent configuration](https://github.com/rubygarage/truemail/wiki/Using-custom-independent-configuration)
+
 4. [Whitelist/Blacklist check](https://github.com/rubygarage/truemail/wiki/Whitelist-Blacklist-check)
 
 5. [Regex Validation](https://github.com/rubygarage/truemail/wiki/Regex-validation)
