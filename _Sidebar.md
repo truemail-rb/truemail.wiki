@@ -18,11 +18,27 @@
 
 - [Whitelist/Blacklist check](https://github.com/rubygarage/truemail/wiki/Whitelist-Blacklist-check)
 
+  - [Whitelist case](https://github.com/rubygarage/truemail/wiki/Whitelist-Blacklist-check#whitelist-case)
+
+  - [Whitelist validation case](https://github.com/rubygarage/truemail/wiki/Whitelist-Blacklist-check#whitelist-validation-case)
+
+  - [Blacklist case](https://github.com/rubygarage/truemail/wiki/Whitelist-Blacklist-check#blacklist-case)
+
+  - [Duplication case](https://github.com/rubygarage/truemail/wiki/Whitelist-Blacklist-check#duplication-case)
+
 - [Regex Validation](https://github.com/rubygarage/truemail/wiki/Regex-validation)
+
+  - [With default regex pattern](https://github.com/rubygarage/truemail/wiki/Regex-validation#with-default-regex-pattern)
+
+  - [With custom regex pattern](https://github.com/rubygarage/truemail/wiki/Regex-validation#with-custom-regex-pattern)
 
 - [DNS Validation](https://github.com/rubygarage/truemail/wiki/DNS-validation)
 
 - [SMTP Validation](https://github.com/rubygarage/truemail/wiki/SMTP-validation)
+
+  - [SMTP safe check disabled](https://github.com/rubygarage/truemail/wiki/SMTP-validation#smtp-safe-check-disabled)
+
+  - [SMTP safe check enabled](https://github.com/rubygarage/truemail/wiki/SMTP-validation#smtp-safe-check-enabled)
 
 5. [Event logger](https://github.com/rubygarage/truemail/wiki/Event-logger)
 
