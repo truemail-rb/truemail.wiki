@@ -4,6 +4,14 @@
 
 3. [Configuration](https://github.com/rubygarage/truemail/wiki/Configuration)
 
+  - [Setting global configuration](https://github.com/rubygarage/truemail/wiki/Setting-global-configuration)
+
+    - [Read global configuration](https://github.com/rubygarage/truemail/wiki/Setting-global-configuration#read-global-configuration)
+
+    - [Update global configuration](https://github.com/rubygarage/truemail/wiki/Setting-global-configuration#update-global-configuration)
+
+    - [Reset global configuration](https://github.com/rubygarage/truemail/wiki/Setting-global-configuration#reset-global-configuration)
+
 4. [Whitelist/Blacklist check](https://github.com/rubygarage/truemail/wiki/Whitelist-Blacklist-check)
 
 5. [Regex Validation](https://github.com/rubygarage/truemail/wiki/Regex-validation)
