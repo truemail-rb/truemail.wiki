@@ -1,5 +1,3 @@
-### Configuration features
-
 You can use global gem configuration or custom independent configuration. Available configuration options:
 
 - verifier email
