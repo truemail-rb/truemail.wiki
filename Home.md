@@ -13,7 +13,8 @@ Email validation is a tricky thing. There are a number of different ways to vali
 ## Features
 
 - Configurable validator, validate only what you need
-- Zero runtime dependencies
+- Minimal runtime dependencies
+- Supporting of internationalized emails (EAI)
 - Whitelist/blacklist validation layers
 - Simple SMTP debugger
 - Event logger
